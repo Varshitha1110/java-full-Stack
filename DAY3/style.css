@@ -1,0 +1,28 @@
+
+.nav{
+    background-color:rgb(24, 234, 185);
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.container{
+      height: 75px;
+      width:100vw;
+       background-color:rgba(0, 170, 255, 0.797);
+       padding-bottom: 400px;
+}
+.nav a{
+    width: auto;
+    text-align:right;
+     text-decoration:none;
+     color: black;
+     font-family: 'Courier New', Courier, monospace;
+     padding-left: 8px;
+     padding-right: 20px;
+}
+.nav h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
